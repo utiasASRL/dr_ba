@@ -42,13 +42,10 @@ public:
         }
 
         // Load image to get dimensions only
-        // TODO: This is very slow so I am hardcoding it for now...
-        // load_data();
-        // img_width_ = local_map_.cols();
-        // img_height_ = local_map_.rows();
-        // unload_data();
-        img_width_= 2401; // hardcoded for boreas local maps
-        img_height_ = 2401;
+        cv::Mat img = cv::imread(img_path_, cv::IMREAD_GRAYSCALE);
+        if (img.empty()) throw std::runtime_error("Failed to read image: " + img_path_.string());
+        img_width_  = img.cols;
+        img_height_ = img.rows;
     }
 
     // Add initializer that takes in Eigen matrix directly (mostly for testing)
