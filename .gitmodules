@@ -7,3 +7,4 @@
 [submodule "dro"]
 	path = dro
 	url = git@github.com:utiasASRL/dro.git
+	ignore = untracked
