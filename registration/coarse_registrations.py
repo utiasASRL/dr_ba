@@ -15,7 +15,7 @@ def main(output_path):
     local_map_path = os.path.join(output_path, "local_maps")
 
     # Load coarse registrations parameters
-    opts = yaml.safe_load(open(os.path.join("coarse_registration", "config.yaml"), 'r'))
+    opts = yaml.safe_load(open(os.path.join("registration", "config.yaml"), 'r'))
 
     # Get the pixel resolution and maximum image size
     pix_res = utils.getPixelResolution()

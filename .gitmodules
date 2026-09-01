@@ -4,3 +4,6 @@
 [submodule "ba/deps/lgmath"]
 	path = ba/deps/lgmath
 	url = git@github.com:utiasASRL/lgmath.git
+[submodule "dro"]
+	path = dro
+	url = git@github.com:utiasASRL/dro.git
